@@ -1,0 +1,10 @@
+[package]
+name = "karen-workflow"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+karen-core = { path = "../karen-core" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+toml = { workspace = true }

@@ -1,0 +1,32 @@
+[package]
+name = "karen-python"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "karen_rust"
+crate-type = ["cdylib"]
+
+[dependencies]
+karen-core = { path = "../karen-core" }
+karen-engine = { path = "../karen-engine" }
+karen-security = { path = "../karen-security" }
+karen-tools = { path = "../karen-tools" }
+karen-agents = { path = "../karen-agents" }
+karen-traces = { path = "../karen-traces" }
+karen-telemetry = { path = "../karen-telemetry" }
+karen-learning = { path = "../karen-learning" }
+karen-mcp = { path = "../karen-mcp" }
+karen-sessions = { path = "../karen-sessions" }
+karen-workflow = { path = "../karen-workflow" }
+karen-skills = { path = "../karen-skills" }
+karen-recipes = { path = "../karen-recipes" }
+karen-templates = { path = "../karen-templates" }
+karen-a2a = { path = "../karen-a2a" }
+karen-scheduler = { path = "../karen-scheduler" }
+pyo3 = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+tokio = { workspace = true }
+once_cell = { workspace = true }
+parking_lot = { workspace = true }
