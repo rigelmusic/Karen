@@ -1633,8 +1633,10 @@ class SpeechConfig:
     # back to a different backend that backend's own default voice is used.
     # Kokoro IDs: bm_george / bm_lewis (British male), bf_emma / bf_isabella
     # (British female), af_* / am_* (American).
-    tts_backend: str = "kokoro"  # "kokoro", "openai_tts", "cartesia", "elevenlabs"
-    voice_id: str = "bm_george"
+    # Karen's voice: ElevenLabs (needs ELEVENLABS_API_KEY in the environment;
+    # without it, voice output falls back to the next healthy backend).
+    tts_backend: str = "elevenlabs"  # "kokoro", "openai_tts", "cartesia", "elevenlabs"
+    voice_id: str = "OF8aycveTXJGiYWzf5IN"
     voice_speed: float = 1.0
 
 

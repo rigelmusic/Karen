@@ -362,7 +362,7 @@ async def test_concurrent_tts_health_requests_share_resolution(mock_tts_backend)
             )
 
     assert all(response.json()["available"] is True for response in responses)
-    mock_discover.assert_called_once_with("kokoro")
+    mock_discover.assert_called_once_with("elevenlabs")
 
 
 @pytest.mark.asyncio
